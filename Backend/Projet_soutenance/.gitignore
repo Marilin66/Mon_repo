@@ -1,0 +1,7 @@
+#ignorer l'environnement virtuel ainsi que les fichiers sensibles
+env/
+.env
+__pycache__/
+migrations/
+*.log
+media/
